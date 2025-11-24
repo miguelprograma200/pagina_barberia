@@ -1,0 +1,162 @@
+{% extends "base.html" %}
+{% block title %}Servicios{% endblock %}
+{% block body %}
+
+<!-- Header Section -->
+<section class="bg-zinc-900 py-20 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <span class="text-amber-500 font-bold tracking-widest uppercase text-sm mb-2 block">Nuestro Menú</span>
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">Servicios & Precios</h1>
+        <p class="text-zinc-400 text-lg max-w-2xl mx-auto">
+            Selecciona el tratamiento perfecto para ti. Todos nuestros servicios incluyen lavado y asesoría
+            personalizada.
+        </p>
+    </div>
+</section>
+
+<!-- Services Grid -->
+<section class="py-24 bg-zinc-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <!-- Service 1: Corte Clásico y Moderno -->
+            <div
+                class="bg-zinc-900 rounded-sm overflow-hidden shadow-xl border border-zinc-800 hover:border-amber-500/50 transition-all duration-300 group flex flex-col">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="{{ url_for('static', filename='img/clasico.png') }}" alt="Corte de Cabello"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-zinc-900 via-transparent to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 bg-amber-600 text-white font-bold px-3 py-1 rounded-sm text-sm shadow-lg">
+                        $25.00
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-amber-500 transition-colors">Corte
+                        Clásico y Moderno</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Renueva tu estilo con un corte diseñado para tus facciones. Incluye lavado con champú premium,
+                        masaje capilar y peinado con productos de alta gama.
+                    </p>
+                    <ul class="text-zinc-500 text-sm space-y-2 mb-8 border-t border-zinc-800 pt-4">
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Asesoría de
+                            imagen</li>
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Lavado y masaje
+                        </li>
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Peinado final
+                        </li>
+                    </ul>
+                    <div
+                        class="text-center text-zinc-500 text-xs uppercase tracking-widest border-t border-zinc-800 pt-4">
+                        Disponible en App
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2: Perfilado y Barba -->
+            <div
+                class="bg-zinc-900 rounded-sm overflow-hidden shadow-xl border border-zinc-800 hover:border-amber-500/50 transition-all duration-300 group flex flex-col">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="{{ url_for('static', filename='img/barba.png') }}" alt="Perfilado de Barba"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-zinc-900 via-transparent to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 bg-amber-600 text-white font-bold px-3 py-1 rounded-sm text-sm shadow-lg">
+                        $15.00
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-amber-500 transition-colors">
+                        Perfilado y Barba</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed mb-6 flex-grow">
+                        El cuidado que tu barba merece. Utilizamos toallas calientes para abrir los poros, seguido de un
+                        afeitado preciso o perfilado y aplicación de aceites hidratantes.
+                    </p>
+                    <ul class="text-zinc-500 text-sm space-y-2 mb-8 border-t border-zinc-800 pt-4">
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Toalla caliente
+                        </li>
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Afeitado a navaja
+                        </li>
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Hidratación</li>
+                    </ul>
+                    <div
+                        class="text-center text-zinc-500 text-xs uppercase tracking-widest border-t border-zinc-800 pt-4">
+                        Disponible en App
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3: Paquete Completo -->
+           <div
+                class="bg-zinc-900 rounded-sm overflow-hidden shadow-xl border border-zinc-800 hover:border-amber-500/50 transition-all duration-300 group flex flex-col">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="{{ url_for('static', filename='img/completo.png') }}" alt="Perfilado de Barba"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-zinc-900 via-transparent to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 bg-amber-600 text-white font-bold px-3 py-1 rounded-sm text-sm shadow-lg">
+                        $45.00
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-amber-500 transition-colors">
+                        Paquete Completo</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed mb-6 flex-grow">
+                      La experiencia definitiva de relajacion y estilo. Combina nuestro corte esperto con el Ritual de Barba,mas
+                      una mascarilla facial purificante y bebida de cortesía
+                    </p>
+                    <ul class="text-zinc-500 text-sm space-y-2 mb-8 border-t border-zinc-800 pt-4">
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Corte + Barba
+                        </li>
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Mascarilla Facial
+                        </li>
+                        <li class="flex items-center"><i class="fas fa-check text-amber-500 mr-2"></i> Bebida Premium</li>
+                    </ul>
+                    <div
+                        class="text-center text-zinc-500 text-xs uppercase tracking-widest border-t border-zinc-800 pt-4">
+                        Disponible en App
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- App Promo Section -->
+<section class="py-20 bg-zinc-900 border-t border-zinc-800">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-white mb-6">Reserva tu Cita en Segundos</h2>
+        <p class="text-zinc-400 text-lg mb-8">
+            Descarga nuestra aplicación para ver disponibilidad en tiempo real, elegir a tu barbero favorito y gestionar
+            tus reservas.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a href="#"
+                class="flex items-center gap-3 bg-zinc-950 border border-zinc-700 hover:border-amber-500 px-6 py-3 rounded-sm transition-all duration-300 group">
+                <i class="fab fa-apple text-2xl text-white group-hover:text-amber-500 transition-colors"></i>
+                <div class="text-left">
+                    <div class="text-[10px] text-zinc-400 uppercase leading-none">Download on the</div>
+                    <div class="text-sm font-bold text-white">App Store</div>
+                </div>
+            </a>
+            <a href="#"
+                class="flex items-center gap-3 bg-zinc-950 border border-zinc-700 hover:border-amber-500 px-6 py-3 rounded-sm transition-all duration-300 group">
+                <i class="fab fa-google-play text-2xl text-white group-hover:text-amber-500 transition-colors"></i>
+                <div class="text-left">
+                    <div class="text-[10px] text-zinc-400 uppercase leading-none">Get it on</div>
+                    <div class="text-sm font-bold text-white">Google Play</div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

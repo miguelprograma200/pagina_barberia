@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %} Nosotros {% endblock %}
+{% block body %}
+
+<!-- Hero / Intro Section -->
+<section class="relative py-20 bg-zinc-900 overflow-hidden">
+    <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/wood-pattern.png')]">
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto">
+            <span class="text-amber-500 font-bold tracking-widest uppercase text-sm mb-2 block">Nuestra Esencia</span>
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-8">Más que una Barbería, un Legado</h1>
+            <p class="text-zinc-400 text-lg leading-relaxed mb-6">
+                Fundada con la visión de recuperar el arte perdido de la barbería clásica, nos hemos convertido en el
+                referente de estilo en Valledupar.
+                Combinamos técnicas tradicionales de navaja y toalla caliente con las tendencias más actuales.
+            </p>
+            <p class="text-zinc-400 text-lg leading-relaxed">
+                Cada sillón en nuestro establecimiento es un trono donde el cliente es el rey. Nuestro compromiso no es
+                solo con tu cabello, sino con tu confianza y bienestar.
+            </p>
+            <div class="mt-10 flex justify-center gap-6">
+                <div class="text-center">
+                    <span class="block text-3xl font-bold text-amber-500">5+</span>
+                    <span class="text-xs text-zinc-500 uppercase tracking-wider">Años de Experiencia</span>
+                </div>
+                <div class="w-px bg-zinc-800"></div>
+                <div class="text-center">
+                    <span class="block text-3xl font-bold text-amber-500">2k+</span>
+                    <span class="text-xs text-zinc-500 uppercase tracking-wider">Clientes Felices</span>
+                </div>
+                <div class="w-px bg-zinc-800"></div>
+                <div class="text-center">
+                    <span class="block text-3xl font-bold text-amber-500">100%</span>
+                    <span class="text-xs text-zinc-500 uppercase tracking-wider">Profesionalismo</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Location Section -->
+<section class="py-24 bg-zinc-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <!-- Info -->
+            <div>
+                <span class="text-amber-500 font-bold tracking-widest uppercase text-sm mb-2 block">Ubicación</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Visítanos en Valledupar</h2>
+                <p class="text-zinc-400 mb-8">
+                    Estamos ubicados en el corazón de la ciudad, un espacio diseñado para tu desconexión y relajación.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div
+                            class="flex-shrink-0 w-12 h-12 rounded-sm bg-zinc-900 flex items-center justify-center text-amber-500 border border-zinc-800">
+                            <i class="fas fa-map-marker-alt text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-white font-bold uppercase tracking-wide text-sm">Dirección</h4>
+                            <p class="text-zinc-500 mt-1">Av. Simón Bolívar #12-34<br>Valledupar, Cesar</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div
+                            class="flex-shrink-0 w-12 h-12 rounded-sm bg-zinc-900 flex items-center justify-center text-amber-500 border border-zinc-800">
+                            <i class="fas fa-clock text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-white font-bold uppercase tracking-wide text-sm">Horarios</h4>
+                            <p class="text-zinc-500 mt-1">Lunes - Viernes: 9:00 AM - 8:00 PM<br>Sábados: 10:00 AM - 6:00
+                                PM</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div
+                            class="flex-shrink-0 w-12 h-12 rounded-sm bg-zinc-900 flex items-center justify-center text-amber-500 border border-zinc-800">
+                            <i class="fas fa-phone text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-white font-bold uppercase tracking-wide text-sm">Contacto</h4>
+                            <p class="text-zinc-500 mt-1">+57 300 123 4567<br>contacto@barberia.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="relative h-[400px] rounded-sm overflow-hidden shadow-2xl border border-zinc-800">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62635.70603778655!2d-73.28866386413574!3d10.463146209716797!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e8ab9c4d9955555%3A0x3991bb79d8f9a00!2sValledupar%2C%20Cesar!5e0!3m2!1ses!2sco!4v1700000000000!5m2!1ses!2sco"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    class="grayscale hover:grayscale-0 transition-all duration-500">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

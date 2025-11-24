@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Barbería{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="{{ url_for('static', filename='./img/favicon.ico' )}}">
+</head>
+
+<body class="bg-zinc-950 text-zinc-200 font-sans flex flex-col min-h-screen">
+
+    <header class="bg-zinc-900 border-b border-zinc-800 sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex justify-between items-center">
+            
+            <a href="{{ url_for('inicio') }}" class="text-2xl font-bold text-amber-500 tracking-wider flex items-center gap-2">
+                <i class="fas fa-cut"></i> Barber Boss
+            </a>
+
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="{{ url_for('inicio') }}"
+                    class="text-zinc-300 hover:text-amber-500 transition-colors duration-300 text-sm font-medium uppercase tracking-wide">Inicio</a>
+                <a href="{{ url_for('servicios') }}"
+                    class="text-zinc-300 hover:text-amber-500 transition-colors duration-300 text-sm font-medium uppercase tracking-wide">Servicios</a>
+                <a href="{{ url_for('nosotros') }}"
+                    class="text-zinc-300 hover:text-amber-500 transition-colors duration-300 text-sm font-medium uppercase tracking-wide">Nosotros</a>
+                <a href="#"
+                    class="bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700 hover:border-amber-500 px-5 py-2 rounded-sm transition-all duration-300 text-sm font-medium uppercase tracking-wide flex items-center gap-2">
+                    <i class="fas fa-mobile-alt text-amber-500"></i> Descargar App
+                </a>
+            </div>
+
+           
+            <div class="md:hidden flex items-center">
+                <button class="text-zinc-300 hover:text-white focus:outline-none p-2" aria-label="Toggle Menu">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+        </nav>
+    </header>
+
+   
+    <main class="flex-grow relative">
+        {% block body %}
+        {% endblock %}
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-zinc-900 border-t border-zinc-800 pt-16 pb-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Brand Info -->
+                <div class="space-y-6">
+                    <h3 class="text-xl font-bold text-amber-500 uppercase tracking-wider flex items-center gap-2">
+                        <i class="fas fa-cut"></i> Barbería
+                    </h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        Donde el estilo clásico se encuentra con la precisión moderna. Ofrecemos una experiencia de
+                        cuidado personal superior para el caballero contemporáneo.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/miguel.alcendra/?hl=es-la"
+                            class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-zinc-400 hover:bg-amber-600 hover:text-white transition-all duration-300"
+                            aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/miguelalejandro.alcendraperez"
+                            class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-zinc-400 hover:bg-amber-600 hover:text-white transition-all duration-300"
+                            aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-zinc-400 hover:bg-amber-600 hover:text-white transition-all duration-300"
+                            aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+              
+                <div>
+                    <h3
+                        class="text-lg font-semibold text-white uppercase tracking-wide mb-6 border-b border-zinc-800 pb-2 inline-block">
+                        Enlaces</h3>
+                    <ul class="space-y-3">
+                        <li><a href="{{ url_for('inicio') }}"
+                                class="text-zinc-400 hover:text-amber-500 transition-colors text-sm flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-zinc-600"></i> Inicio</a></li>
+                        <li><a href="{{ url_for('servicios') }}"
+                                class="text-zinc-400 hover:text-amber-500 transition-colors text-sm flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-zinc-600"></i> Servicios</a></li>
+                        <li><a href="{{ url_for('nosotros') }}"
+                                class="text-zinc-400 hover:text-amber-500 transition-colors text-sm flex items-center gap-2"><i
+                                    class="fas fa-chevron-right text-xs text-zinc-600"></i> Nosotros</a></li>
+                        
+                    </ul>
+                </div>
+
+           
+                <div>
+                    <h3
+                        class="text-lg font-semibold text-white uppercase tracking-wide mb-6 border-b border-zinc-800 pb-2 inline-block">
+                        Contacto</h3>
+                    <ul class="space-y-4 text-sm text-zinc-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-amber-500"></i>
+                            <span>Av. Principal 123, Local 4<br>Ciudad, valledupar 12345</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-amber-500"></i>
+                            <span>+1 234 567 890</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-clock mt-1 text-amber-500"></i>
+                            <div>
+                                <p><span class="text-white">Lun - Vie:</span> 8:00 AM - 8:00 PM</p>
+                                <p><span class="text-white">Sáb:</span> 7:00 AM - 10:00 PM</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-zinc-800 pt-8 text-center">
+                <p class="text-zinc-600 text-xs">
+                    &copy; 2024 Barbería. Todos los derechos reservados. creado por Miguel Alcendra Perez
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
